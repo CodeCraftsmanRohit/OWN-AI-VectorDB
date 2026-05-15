@@ -1,5 +1,3 @@
-
-```markdown
 # C++ Vector Database & Local RAG Engine
 
 A lightweight, from-scratch vector database engine designed to explore the internal mechanics of production systems like Pinecone, Weaviate, and Chroma.
@@ -94,11 +92,3 @@ The C++ backend serves a fully functional JSON API for programmatic access.
 * **Frontend Overhaul:** Replace the current vanilla HTML/JS interface with a dedicated React dashboard for more complex state management during document ingestion and benchmarking.
 * **Persistent Storage:** Currently, the index is held entirely in memory. Future iterations will map the graph structure to disk for persistence across server restarts.
 * **Expanded Model Support:** Abstract the Ollama client layer to support external API providers.
-
-```
-
-***
-
-Since the backend is written in C++ and you have strong experience with the MERN stack, replacing the basic HTML file with a standalone React dashboard would be a massive, authentic upgrade. Would you like me to help outline the architecture for connecting a new React frontend to this C++ API?
-
-```
